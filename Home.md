@@ -1,4 +1,4 @@
 Welcome to the RAD wiki!
 
-* [Game Development](Game Development)
-* [Application Development](Application Development)
+* [Game Development](GameDevelopment)
+* [Application Development](ApplicationDevelopment)
