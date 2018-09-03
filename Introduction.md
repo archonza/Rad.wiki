@@ -1,4 +1,4 @@
-Jumper1 is a 2D Side Scroller.</br>
+Jumper1 is a 2D Side Scroller.\n
 It is the first version in the Jumper series.
 The game has levels.
 Each level has to be completed before the timer expires.
